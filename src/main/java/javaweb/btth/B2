@@ -1,0 +1,12 @@
+Mã 201 Created thuộc nhóm 2xx → Nhóm Success (Thành công).
+Ý nghĩa: request đã được server xử lý thành công và một tài nguyên mới đã được tạo ra.
+
+Câu 3: Client gửi GET /api/sanpham/999 nhưng sản phẩm không tồn tại
+→ Server trả về mã 404 Not Found
+Giải thích: Mã 404 thuộc nhóm 4xx (Client Error), cho biết lỗi xuất phát từ phía
+client — cụ thể là client yêu cầu một tài nguyên không tồn tại trên server. Server đã nhận và hiểu request, nhưng không tìm thấy dữ liệu tương ứng.
+
+Câu 4: Server gặp lỗi xử lý không xác định → nhóm 5xx
+→ Dùng mã 500 Internal Server Error
+Giải thích: Nhóm 5xx (Server Error) cho biết lỗi xảy ra ở phía server
+ không phải do client. Mã 500 là mã chung nhất trong nhóm này dùng khi server gặp lỗi không lường trước được (ví dụ: exception chưa được xử lý, lỗi kết nối database, bug trong code...).

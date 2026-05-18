@@ -1,0 +1,30 @@
+ Web Service là một cơ chế cho phép các ứng dụng khác nhau, dù được phát triển bằng ngôn ngữ hay
+ nền tảng nào, vẫn có thể "giao tiếp" và "trao đổi dữ liệu" với nhau qua mạng dùng các giao thức
+ chuẩn. Nó đóng vai trò như một "phiên dịch viên" và "người quản lý cửa" tập trung. Thay vì mỗi
+ ứng dụng tự loay hoay với dữ liệu, chúng sẽ gửi yêu cầu đến Web Service, và Web Service sẽ xử lý
+ logic nghiệp vụ, truy cập dữ liệu và trả về kết quả theo một định dạng đã thống nhất.
+
+
+ Câu 2: Bảng so sánh SOAP và REST
+ Tiêu chíSOAPRESTGiao thức truyền tảiChỉ dùng HTTP, SMTP, TCP (bắt buộc theo chuẩn WS)HTTP/HTTP
+ Định dạng dữ liệu chínhXML (bắt buộc)JSON, XML, HTML, Plain Text (tùy ý)Trạng thái
+ Stateful Stateless Tính dễ dàng triển khaiPhức tạp, cần tuân thủ nhiều chuẩn WS-*Đơn giản,
+ dễ triển khai, phổ biến hơn
+
+ JSON
+ json{
+   "sinhvien": {
+     "maso": "SV001",
+     "hoten": "Nguyễn Văn A",
+     "diem": [8.5, 7.0, 9.0]
+   }
+ }
+ XML
+ <?xml version="1.0" encoding="UTF-8"?>
+ <sinhvien>
+     <maso>SV001</maso>
+     <hoten>Nguyễn Văn A</hoten>
+     <diem>8.5</diem>
+     <diem>7.0</diem>
+     <diem>9.0</diem>
+ </sinhvien>
